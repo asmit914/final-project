@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hotel Price Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <div class="logo">LUXURY STAY<span>.</span></div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#calculator">Calculator</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Calculate Your Perfect Stay</h1>
+
+            <p>
+                Experience luxury with transparent pricing.
+                Plan your stay and calculate your room charges instantly.
+            </p>
+
+            <a href="#calculator" class="hero-btn">
+                Calculate Now
+            </a>
+        </div>
+    </section>
+
+    <!-- Calculator Section -->
+    <section class="calculator-section" id="calculator">
+
+        <h2>Hotel Price Calculator</h2>
+
+        <p class="section-description">
+            Enter your booking details to calculate the total price.
+        </p>
+
+        <div class="calculator-container">
+
+            <!-- Input Form -->
+            <div class="calculator-form">
+
+                <h3>Booking Details</h3>
+
+                <div class="form-group">
+                    <label for="guestName">Guest Name</label>
+
+                    <input
+                        type="text"
+                        id="guestName"
+                        placeholder="Enter your name"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="roomType">Select Room Type</label>
+
+                    <select id="roomType">
+                        <option value="">Choose a room</option>
+                        <option value="1500">Standard Room - ₹1500/night</option>
+                        <option value="2500">Deluxe Room - ₹2500/night</option>
+                        <option value="4000">Luxury Suite - ₹4000/night</option>
+                        <option value="6000">Presidential Suite - ₹6000/night</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="checkIn">Check-in Date</label>
+
+                    <input type="date" id="checkIn">
+                </div>
+
+                <div class="form-group">
+                    <label for="checkOut">Check-out Date</label>
+
+                    <input type="date" id="checkOut">
+                </div>
+
+                <div class="form-group">
+                    <label for="guests">Number of Guests</label>
+
+                    <input
+                        type="number"
+                        id="guests"
+                        min="1"
+                        max="10"
+                        value="1"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="extraBed">Extra Bed</label>
+
+                    <select id="extraBed">
+                        <option value="0">No Extra Bed</option>
+                        <option value="500">1 Extra Bed - ₹500/night</option>
+                        <option value="1000">2 Extra Beds - ₹1000/night</option>
+                    </select>
+                </div>
+
+                <button id="calculateBtn">
+                    Calculate Price
+                </button>
+
+                <button id="resetBtn" class="reset-btn">
+                    Reset
+                </button>
+
+                <p id="errorMessage"></p>
+
+            </div>
+
+            <!-- Price Summary -->
+            <div class="price-summary">
+
+                <h3>Price Summary</h3>
+
+                <div class="summary-item">
+                    <span>Guest Name</span>
+                    <strong id="summaryName">-</strong>
+                </div>
+
+                <div class="summary-item">
+                    <span>Room Type</span>
+                    <strong id="summaryRoom">-</strong>
+                </div>
+
+                <div class="summary-item">
+                    <span>Number of Nights</span>
+                    <strong id="summaryNights">0</strong>
+                </div>
+
+                <div class="summary-item">
+                    <span>Number of Guests</span>
+                    <strong id="summaryGuests">0</strong>
+                </div>
+
+                <hr>
+
+                <div class="summary-item">
+                    <span>Room Charges</span>
+                    <strong id="roomCharges">₹0</strong>
+                </div>
+
+                <div class="summary-item">
+                    <span>Extra Bed Charges</span>
+                    <strong id="extraCharges">₹0</strong>
+                </div>
+
+                <div class="summary-item">
+                    <span>Tax (5%)</span>
+                    <strong id="taxAmount">₹0</strong>
+                </div>
+
+                <hr>
+
+                <div class="total-price">
+                    <span>Total Amount</span>
+                    <h2 id="totalAmount">₹0</h2>
+                </div>
+
+                <p class="summary-note">
+                    * Prices are calculated based on the selected
+                    room, number of nights, extra beds and 5% tax.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+
+        <h2>About Our Price Calculator</h2>
+
+        <p>
+            Our Hotel Price Calculator helps guests estimate their
+            accommodation expenses before booking. Select your room,
+            choose your travel dates and enter your requirements to
+            get an instant price breakdown. Enjoy a simple and
+            transparent hotel planning experience.
+        </p>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <h3>LUXURY STAY</h3>
+
+        <p>
+            Comfort, elegance and transparent pricing.
+        </p>
+
+        <p>© 2026 Luxury Stay. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

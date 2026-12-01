@@ -1,0 +1,394 @@
+
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #333333;
+}
+
+/* Navigation */
+
+.header {
+    background: #172b2b;
+    padding: 20px 7%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #d6b36a;
+}
+
+.header nav {
+    display: flex;
+    gap: 30px;
+}
+
+.header nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.header nav a:hover {
+    color: #d6b36a;
+}
+
+/* Hero Section */
+
+.hero {
+    min-height: 480px;
+
+    background:
+        linear-gradient(
+            rgba(23, 43, 43, 0.82),
+            rgba(23, 43, 43, 0.82)
+        ),
+        url("https://images.unsplash.com/photo-1566073771259-6a8506099945")
+        center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    padding: 50px 8%;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero h1 {
+    color: #ffffff;
+    font-size: 52px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    color: #ffffff;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background: #d6b36a;
+    color: #172b2b;
+
+    padding: 14px 28px;
+    border-radius: 5px;
+
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: #ffffff;
+}
+
+/* Calculator Section */
+
+.calculator-section {
+    padding: 75px 8%;
+}
+
+.calculator-section h2,
+.about-section h2 {
+    text-align: center;
+    color: #172b2b;
+    font-size: 34px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.section-description {
+    text-align: center;
+    color: #777777;
+    margin-bottom: 40px;
+    font-size: 16px;
+}
+
+.calculator-container {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 30px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Form and Summary Cards */
+
+.calculator-form,
+.price-summary {
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 10px;
+
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+.calculator-form h3,
+.price-summary h3 {
+    color: #172b2b;
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+/* Input Fields */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 13px;
+
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #d6b36a;
+    box-shadow: 0 0 4px rgba(214, 179, 106, 0.5);
+}
+
+/* Buttons */
+
+#calculateBtn,
+.reset-btn {
+    width: 100%;
+    padding: 14px;
+
+    border: none;
+    border-radius: 5px;
+
+    background: #d6b36a;
+    color: #172b2b;
+
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+#calculateBtn:hover,
+.reset-btn:hover {
+    background: #172b2b;
+    color: #ffffff;
+}
+
+.reset-btn {
+    margin-top: 12px;
+}
+
+/* Error Message */
+
+#errorMessage {
+    color: #c0392b;
+    font-size: 14px;
+    margin-top: 15px;
+    line-height: 1.5;
+}
+
+/* Price Summary */
+
+.price-summary h3 {
+    border-bottom: 2px solid #d6b36a;
+    padding-bottom: 15px;
+}
+
+.summary-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+
+    margin-bottom: 22px;
+    font-size: 15px;
+}
+
+.summary-item span {
+    color: #777777;
+}
+
+.summary-item strong {
+    color: #333333;
+    text-align: right;
+}
+
+.price-summary hr {
+    border: none;
+    border-top: 1px solid #dddddd;
+    margin: 20px 0;
+}
+
+/* Total Price */
+
+.total-price {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.total-price span {
+    font-size: 17px;
+    font-weight: bold;
+    color: #172b2b;
+}
+
+.total-price h2 {
+    font-size: 27px;
+    color: #a47c30;
+}
+
+.summary-note {
+    color: #777777;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-top: 25px;
+}
+
+/* About Section */
+
+.about-section {
+    padding: 75px 8%;
+    background: #ffffff;
+}
+
+.about-section h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.about-section p {
+    max-width: 900px;
+    margin: auto;
+    font-size: 16px;
+    line-height: 1.8;
+    text-align: left;
+    color: #777777;
+}
+
+/* Footer */
+
+.footer {
+    background: #102020;
+    color: #ffffff;
+    text-align: center;
+    padding: 35px 8%;
+}
+
+.footer h3 {
+    color: #d6b36a;
+    margin-bottom: 12px;
+}
+
+.footer p {
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .header {
+        flex-direction: column;
+        gap: 18px;
+        padding: 20px 5%;
+    }
+
+    .header nav {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 400px;
+        padding: 50px 5%;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .calculator-section,
+    .about-section {
+        padding: 50px 5%;
+    }
+
+    .calculator-section h2,
+    .about-section h2 {
+        font-size: 28px;
+    }
+
+    .calculator-container {
+        grid-template-columns: 1fr;
+    }
+
+    .calculator-form,
+    .price-summary {
+        padding: 25px 20px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .header nav {
+        gap: 12px;
+    }
+
+    .header nav a {
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .total-price h2 {
+        font-size: 22px;
+    }
+}
